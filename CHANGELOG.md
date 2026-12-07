@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.2](https://github.com/andrewheberle/dns-checker/compare/v1.2.1...v1.2.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 218b3cb ([#65](https://github.com/andrewheberle/dns-checker/issues/65)) ([66bea21](https://github.com/andrewheberle/dns-checker/commit/66bea21bbe14173b1d9de2f881fdb2df0d1ac923))
+
 ## [1.2.1](https://github.com/andrewheberle/dns-checker/compare/v1.2.0...v1.2.1) (2026-11-30)
 
 
